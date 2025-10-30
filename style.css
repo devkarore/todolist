@@ -1,0 +1,167 @@
+
+
+.logo img {
+    max-width:60px;
+}
+
+.btn-primary:hover {
+    background-color:#4d7c88 !important;
+}
+
+.btn-primary {
+    background-color: #73b8c9 !important;
+    border-color:#73b8c9 !important;
+}
+
+input::placeholder {
+  font-style: italic;
+  opacity: 0.5 !important;
+  color: #73b8c9 !important;
+}
+
+input[type=text] {
+  font-style: italic;
+  color: #73b8c9 !important;
+}
+
+.navbar {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+
+/* animationheader */
+.onde {
+  position: absolute;
+  width: 100%;
+  height:2vh;
+  margin-bottom:-7px; /*Fix for safari gap*/
+  min-height:90px;
+  top: 0;
+}
+
+
+/* Animation */
+
+.parallaxonde > use {
+  animation: move-forever 25s cubic-bezier(.55,.5,.45,.5)     infinite;
+}
+.parallaxonde > use:nth-child(1) {
+  animation-delay: -2s;
+  animation-duration: 7s;
+}
+.parallaxonde > use:nth-child(2) {
+  animation-delay: -3s;
+  animation-duration: 10s;
+}
+.parallaxonde > use:nth-child(3) {
+  animation-delay: -4s;
+  animation-duration: 13s;
+}
+.parallaxonde > use:nth-child(4) {
+  animation-delay: -5s;
+  animation-duration: 20s;
+}
+@keyframes move-forever {
+  0% {
+   transform: translate3d(-90px,0,0);
+  }
+  100% { 
+    transform: translate3d(85px,0,0);
+  }
+}
+
+/* BARRE DE PROGRESSION  */
+
+.progress-container {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    padding: 3px;
+    margin: 15px 0;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.progress-bar-custom {
+    background: linear-gradient(45deg, #73b8c9, #4d7c88);
+    height: 20px;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+    transition: width 0.6s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-bar-custom::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    animation: shimmer 2s infinite;
+}
+.progress-text {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+@keyframes shimmer {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+#addScrumboard {
+    font-size: 155px;
+    font-weight: 100;
+    /* cursor: pointer; */
+}
+.etat {
+    width: 300px;
+    min-width: 300px !important;
+}
+
+.tache {
+    text-decoration: none;
+}
+.tache p {
+    font-size: 12px;
+}
+.tache h6 {
+    max-width: 80%;
+}
+.tache img {
+    width: 17px;
+    height: 20px;
+    margin-left: 8px;
+}
+
+.tache .tempsPasse, .tache .estimation {
+    font-size: 12px;
+}
+
+.tache .fleche {
+  width: 30px;
+  height: auto;
+  margin: 5px 0;
+}
+
+.tache .fleche.previous{
+  transform: rotate(180deg);
+}
+
+
+
+
+body .transparent {
+    padding: 15px; 
+    background-color: rgba(255, 255, 255, 0.750);
+}
+
+
